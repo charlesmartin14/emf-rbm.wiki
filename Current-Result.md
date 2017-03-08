@@ -23,6 +23,7 @@ rbm = emf_rbm.EMF_RBM(verbose=True, monitor=True, learning_rate=0.1, neq_steps=5
 
 
 
+
 Bad: Solver fails
 
 rbm = emf_rbm.EMF_RBM(verbose=True, monitor=True, neq_steps=10, learning_rate=0.1, n_iter=100, batch_size=10, weight_decay='L1', decay=0.5 )
